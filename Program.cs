@@ -1,5 +1,8 @@
 ﻿using System.Security.Cryptography;
 
+//Aufgabe1();
+//Aufgabe2();
+//Aufgabe3();
 Aufgabe4();
 
 static void Aufgabe1(){
